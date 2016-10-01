@@ -24,3 +24,7 @@ E.g:
  - `@NATOBot opt-in [python] naa always` : This notifies the user of all the posts that are identified as NAA by the bot and tagged python, whether the user is present in the room, or not. 
  - `@NATOBot opt-in all naa` : This notifies the user of all the posts that are identified as NAA by the bot only when they are present in the room. 
  - `@NATOBot opt-in all all always` : This notifies the user of all the posts in NATO, whether the user is present in the room, or not. 
+
+# `opt-out` command format 
+
+The `opt-out` command unlists the users only when the arguments are the same as those provided when they opted in. 
