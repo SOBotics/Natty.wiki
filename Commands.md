@@ -9,8 +9,14 @@
      blacklist     - Adds a given statement to the list of blacklisted words
      iswhitelisted - Checks if the given statement is whitelisted
      isblacklisted - Checks if the given statement is blacklisted
-     opt-in        - Notifies the user of the posts that he has opted in
+     rmblacklist   - Removes the given statement from blacklist
+     rmwhitelist   - Removes the given statement from whitelist
+     opt-in        - Notifies the user of the requested posts
      opt-out       - Unlists the user from notifications
+     remind        - Adds a remainder to the list of requests
+     showreqs      - Shows the list of requests
+     rmreq         - Removes the request from the list of requests
+     quota         - Returns the remaining API Qouta
 
 # `opt-in` command format
 
