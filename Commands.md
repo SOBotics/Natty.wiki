@@ -17,6 +17,8 @@
      showreqs      - Shows the list of requests
      rmreq         - Removes the request from the list of requests
      quota         - Returns the remaining API Qouta
+     fetch         - will fetch reports that have not received feedback
+     send          - send feedback to those reports in the top down order
 
 # `opt-in` command format
 
@@ -34,3 +36,15 @@ E.g:
 # `opt-out` command format 
 
 The `opt-out` command unlists the users only when the arguments are the same as those provided when they opted in. 
+
+# `fetch` command format
+
+The fetch command also takes a few arguments that can be used to get the posts that have not received feedback. The command alone, without any arguments returns a list of answerIds. The other options are 
+
+ - `links` : This returns the answerIds of the posts along with the links to those posts. This is useful to send bulk feedback. 
+ - `posts` : This calls the API again and returns the posts with the latest data. This works only when there are less than 10 posts available in the feedback queue. 
+ - `amount` : This returns the number of available posts in the feedback queue. 
+
+# `send` command format
+
+The `send` command can be used to send mass feedback. However the feedback must be in the order of what is present in the feedback queue. The argument `reverse` can be used to send the feedback in the bottoms-up manner. 
