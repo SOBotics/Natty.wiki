@@ -2,6 +2,6 @@
 
 Welcome to the NATOBot wiki!
 
-This Page is still under construction. 
+To see a list of commands [jump here](https://github.com/Bhargav-Rao/NATOBot/wiki/Commands). 
 
-Visit the other pages. 
+To see the history of the bot [jump here](https://github.com/Bhargav-Rao/NATOBot/wiki/History)
