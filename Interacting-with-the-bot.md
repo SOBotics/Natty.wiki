@@ -15,3 +15,21 @@ Important Notes:
 3. The feedback needs to start with `tp`, `fp` or `ne` as needed. There can be any other wordings after that. 
 
 To check if your feedback has been received, check for the feedback on the Sentinel page of that particular post. 
+
+# Mass Feedback 
+
+Whenever there has been a long list of reports that have not been given feedback to, we can use the [`fetch`](https://github.com/SOBotics/NATOBot/wiki/Commands#fetch-command-format) and [`send`](https://github.com/SOBotics/NATOBot/wiki/Commands#send-command-format) commands to give mass feedback. 
+
+The format for sending mass feedback is very easy. At first you need to request for a set of links. This can be done as follows: 
+
+    @NATOBot fetch links 
+
+To which the bot replies with a set of links. The feedback needs to be sent in order of the returned reports. This can be done as follows 
+
+    @NATOBot send tp t fp unclear ne n f tp 
+
+Important Notes: 
+
+1. If you need to skip a report, Send unclear or u. Note that those reports would be skipped and hence at the start of the next `send` batch, you need to again skip those. 
+2. If you are unsure whether a report has been skipped or not, please use the `fetch` command again. It is always better to be sure than sorry. 
+
