@@ -1,1 +1,1 @@
-Brought to you by team [SOCVFinder](http://chat.stackoverflow.com/rooms/111347/socvfinder).
+Brought to you by team [SOBotics](http://chat.stackoverflow.com/rooms/111347/Sobotics).
