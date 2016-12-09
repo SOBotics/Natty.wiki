@@ -1,1 +1,1 @@
-Brought to you by team [SOBotics](http://chat.stackoverflow.com/rooms/111347/Sobotics).
+Brought to you by team [SOBotics](https://github.com/SOBotics).
