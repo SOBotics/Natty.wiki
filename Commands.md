@@ -26,12 +26,12 @@ The command to `opt-in` for a tag needs three arguments. They are the tag, the t
 
 E.g: 
 
- - `@NATOBot opt-in [python] all` : This notifies the user of all the posts in NATO tagged python, only when they are present in the room.
- - `@NATOBot opt-in [python] naa` : This notifies the user of all the posts that are identified as NAA by the bot and tagged python, only when they are present in the room. 
- - `@NATOBot opt-in [python] all always` : This notifies the user of all the posts in NATO tagged python, whether the user is present in the room, or not. 
- - `@NATOBot opt-in [python] naa always` : This notifies the user of all the posts that are identified as NAA by the bot and tagged python, whether the user is present in the room, or not. 
- - `@NATOBot opt-in all naa` : This notifies the user of all the posts that are identified as NAA by the bot only when they are present in the room. 
- - `@NATOBot opt-in all all always` : This notifies the user of all the posts in NATO, whether the user is present in the room, or not. 
+ - `@Natty opt-in [python] all` : This notifies the user of all the posts identified by the bot tagged python, only when they are present in the room.
+ - `@Natty opt-in [python] naa` : This notifies the user of all the posts that are identified as NAA by the bot and tagged python, only when they are present in the room. 
+ - `@Natty opt-in [python] all always` : This notifies the user of all the posts identified by the bot tagged python, whether the user is present in the room, or not. 
+ - `@Natty opt-in [python] naa always` : This notifies the user of all the posts that are identified as NAA by the bot and tagged python, whether the user is present in the room, or not. 
+ - `@Natty opt-in all naa` : This notifies the user of all the posts that are identified as NAA by the bot only when they are present in the room. 
+ - `@Natty opt-in all all always` : This notifies the user of all the posts identified by the bot, whether the user is present in the room, or not. 
 
 # `opt-out` command format 
 
