@@ -22,11 +22,11 @@ Whenever there has been a long list of reports that have not been given feedback
 
 The format for sending mass feedback is very easy. At first you need to request for a set of links. This can be done as follows: 
 
-    @NATOBot fetch links 
+    @Natty fetch links 
 
 To which the bot replies with a set of links. The feedback needs to be sent in order of the returned reports. This can be done as follows 
 
-    @NATOBot send tp t fp unclear ne n f tp 
+    @Natty send tp t fp unclear ne n f tp 
 
 Important Notes: 
 
