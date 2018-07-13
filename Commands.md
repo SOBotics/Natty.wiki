@@ -1,24 +1,36 @@
 # The list of commands are 
 
-     help          - Returns the information regarding the chatbot
-     commands      - Returns the list of commands associated with this bot
-     alive         - Returns a test reply to inform that the bot is alive
-     check         - Checks the sanity of a given post
-     addsalute     - Adds a given statement to the list of salutations
-     whitelist     - Adds a given statement to the list of whitelisted words
-     blacklist     - Adds a given statement to the list of blacklisted words
-     iswhitelisted - Checks if the given statement is whitelisted
-     isblacklisted - Checks if the given statement is blacklisted
-     rmblacklist   - Removes the given statement from blacklist
-     rmwhitelist   - Removes the given statement from whitelist
-     opt-in        - Notifies the user of the requested posts
-     opt-out       - Unlists the user from notifications
-     remind        - Adds a remainder to the list of requests
-     showreqs      - Shows the list of requests
-     rmreq         - Removes the request from the list of requests
-     quota         - Returns the remaining API Qouta
-     fetch         - will fetch reports that have not received feedback
-     send          - send feedback to those reports in the top down order
+    addcheckuser    - Adds a new user to the special users list
+    addsalute       - Adds a given statement to the list of salutations
+    alive           - Returns a test reply to inform that the bot is alive
+    blacklist       - Adds a given statement to the list of blacklisted words
+    check           - Checks the sanity of a given post
+    delete          - Deletes a given comment
+    feedback        - Provides feedback on a given post
+    fetch           - Returns a list of posts that need feedback, See the wiki for more details
+    halp            - Plop, check it out
+    help            - Returns information regarding the chatbot
+    hi              - Hi, Test it out
+    isblacklisted   - Checks if the given statement is blacklisted
+    iswhitelisted   - Checks if the given statement is whitelisted
+    opt-in          - Notifies the user of the requested posts, see the wiki for more details
+    opt-out         - Unnotifies the user. 
+    quota           - Returns the remaining API Quota
+    reboot          - Reboots the bot
+    remind          - Adds a reminder to the list of requests
+    rmblacklist     - Removes the given statement from blacklist
+    rmreq           - Removes the request from the list of requests
+    rmwhitelist     - Removes the given statement from whitelist  
+    report          - Reports the mentioned post as a true negative NAA/VLQ
+    say             - Echoes the user input
+    send            - Sends a mass feedback, see the wiki for more details
+    showreqs        - Shows the list of requests
+    status          - Returns the status of the bot
+    stopflagging    - Stops auto flagging
+    test            - Tests a mock body if it would be caught for any filters
+    whitelist       - Adds a given statement to the list of whitelisted words
+    wishBD          - Wishes the user a very happy birthday
+    commands        - Returns the list of commands associated with this bot
 
 # `opt-in` command format
 
