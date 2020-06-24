@@ -2,11 +2,11 @@
 
 There are 3 types of feedback, which are 
 
-1. ***`tp`*** : This means that the post reported by the bot is *"flaggable"*. If you flag the post which has been reported either as spam, offensive, NAA or VLQ, reply to that particular message with `tp` or `t`. 
+1. ***`tp`*** : (stands for true positive). This means that the post reported by the bot is *"flaggable"*. If you flag the post which has been reported either as spam, offensive, NAA or VLQ, reply to that particular message with `tp` or `t`. 
 
-2. ***`ne`*** : This means that the post reported by the bot is *badly formatted* and needs an edit. If you edit the post which has been reported, reply to that particular message with `ne` or `n`. 
+2. ***`ne`*** : (stands for needs editing). This means that the post reported by the bot is *badly formatted* and needs an edit. If you edit the post which has been reported, reply to that particular message with `ne` or `n`. 
 
-3. ***`fp`*** : This means that the post reported by the bot neither needs to be flagged nor needs to be edited. If such is the case, then reply to that particular message with `fp` or `f`. 
+3. ***`fp`*** : (stands for false positive). This means that the post reported by the bot neither needs to be flagged nor needs to be edited. If such is the case, then reply to that particular message with `fp` or `f`. 
 
 Important Notes:
 
